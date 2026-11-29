@@ -1,0 +1,1 @@
+# windhawk-taskbar-news-ticker
