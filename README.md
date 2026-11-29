@@ -57,9 +57,15 @@ Tested on Windows 10.
 - Only the primary taskbar is supported.
 - The ticker is hidden when there is not enough free space and while a full screen app is active.
 
+## Network access
+
+The mod requests every RSS feed URL listed in its settings. By default that is 12 feeds on 4 hosts: `feeds.bbci.co.uk`, `www.aljazeera.com`, `www.france24.com` and `rss.dw.com` (redirects are followed).
+
+Requests are made when the mod starts (including after a settings change), every refresh interval (5 minutes by default), every 30 seconds while no feed returns any headline, and on middle click. Each request reveals your IP address to the host, with the user agent `TaskbarNewsTicker/1.0`, which identifies the mod. No other data is sent.
+
 ## News content
 
-The mod downloads only the RSS feeds listed in its settings. Headlines and articles belong to their publishers. This project is not affiliated with or endorsed by BBC, Al Jazeera, France 24, DW, Microsoft or Windhawk.
+Headlines and articles belong to their publishers. This project is not affiliated with or endorsed by BBC, Al Jazeera, France 24, DW, Microsoft or Windhawk.
 
 ## License
 
